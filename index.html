@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="blue">
+<head>
+<meta charset="utf-8">
+<title>Mohan Kumar VP | Cybersecurity Analyst</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+html[data-mode=blue]{--ac:#00f0ff;--ac2:#ff2bd6;--glow:rgba(0,240,255,.28)}
+:root{--bg:#05030d;--pn:rgba(10,8,28,.93);--ln:rgba(255,255,255,.12);--tx:#e8ecff;--mut:#8e93b8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 "Chakra Petch",system-ui,sans-serif;overflow:hidden;height:100vh}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9990;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}
+#bg{position:fixed;inset:0;z-index:-1}
+a{color:var(--ac)}
+button,input{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:48px;z-index:9999;display:flex;align-items:center;gap:16px;padding:0 16px;background:rgba(5,3,13,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--ac);box-shadow:0 0 20px var(--glow)}
+.lg{font-weight:700;color:var(--ac);letter-spacing:.04em;text-shadow:0 0 10px var(--ac)}
+.ctl{display:flex;gap:8px;align-items:center;font:400 12px "JetBrains Mono",monospace;color:var(--mut)}
+#desk{position:relative;height:100vh;padding-top:48px}
+.ics{position:absolute;left:14px;top:66px;display:grid;grid-template-columns:repeat(2,84px);gap:6px}
+.ic{width:84px;background:none;border:1px solid transparent;border-radius:8px;color:var(--tx);cursor:pointer;padding:8px 4px;text-align:center;font-size:12px}
+.ic:hover{border-color:var(--ac);background:rgba(0,0,0,.4);box-shadow:0 0 16px var(--glow)}
+.ic svg{display:block;margin:0 auto 4px;width:30px;height:30px;stroke:var(--ac);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px var(--ac))}
+.hero{position:absolute;left:212px;bottom:44px;max-width:min(640px,calc(100vw - 232px));pointer-events:none}
+.hero a,.hero button{pointer-events:auto}
+.st{display:inline-flex;align-items:center;gap:10px;font:400 13px "JetBrains Mono",monospace;color:var(--mut);margin-bottom:10px}
+.st i{width:8px;height:8px;border-radius:50%;background:var(--ac);animation:pu 2s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 10px transparent}0%{box-shadow:0 0 0 0 var(--glow)}}
+h1{margin:0 0 8px;font-weight:700;font-size:clamp(38px,6.4vw,84px);line-height:1;letter-spacing:-.01em}
+.gl{position:relative;display:inline-block;text-shadow:0 0 22px var(--glow)}
+.gl::before,.gl::after{content:attr(data-t);position:absolute;left:0;top:0}
+.gl::before{color:var(--ac2);clip-path:inset(0 0 58% 0);animation:g1 3.6s infinite steps(1)}
+.gl::after{color:var(--ac);clip-path:inset(56% 0 0 0);animation:g2 3s infinite steps(1)}
+@keyframes g1{0%,91%,100%{transform:none}93%{transform:translate(-5px,1px)}96%{transform:translate(4px,-1px)}}
+@keyframes g2{0%,86%,100%{transform:none}88%{transform:translate(5px,0)}91%{transform:translate(-4px,1px)}}
+.sb{margin:0 0 6px;font-size:clamp(16px,2vw,22px);color:var(--ac)}
+.hint{margin:0;color:var(--mut);font-size:14px}
+.win{position:absolute;background:var(--pn);border:1px solid var(--ac);border-radius:8px;box-shadow:0 0 30px var(--glow),0 20px 50px rgba(0,0,0,.6);backdrop-filter:blur(8px);width:min(520px,calc(100vw - 24px))}
+.tb{display:flex;justify-content:space-between;align-items:center;padding:7px 12px;border-bottom:1px solid var(--ac);background:linear-gradient(90deg,var(--glow),transparent);cursor:move;font:500 13px "JetBrains Mono",monospace;color:var(--ac);touch-action:none;user-select:none}
+.x{background:none;border:1px solid var(--ac2);color:var(--ac2);width:24px;height:24px;border-radius:4px;cursor:pointer;line-height:1;padding:0}
+.bd{padding:16px 18px;max-height:calc(100vh - 150px);overflow:auto}
+.bd h3{margin:0;font-size:19px}.bd p{margin:0 0 10px}
+.org{color:var(--ac);font-size:14px;margin-bottom:6px}
+.wh{font:400 12px "JetBrains Mono",monospace;color:var(--mut)}
+ul{margin:6px 0 14px;padding-left:20px;color:#cfd3f0}li{margin-bottom:4px}li::marker{color:var(--ac2)}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.tl div{border:1px solid var(--ln);border-radius:8px;padding:10px 4px;text-align:center;font-size:13px;transition:.25s}
+.tl div:hover{border-color:var(--ac);box-shadow:0 0 16px var(--glow)}
+.tl svg{display:block;margin:0 auto 4px;width:30px;height:30px;stroke:var(--ac);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.tl div:hover svg{transform:rotate(-10deg) scale(1.2)}
+.pr{border:1px solid var(--ln);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.pr h3{color:var(--ac2)}
+.btn{display:inline-block;margin:0 8px 8px 0;padding:8px 16px;border:1px solid var(--ac);border-radius:6px;color:var(--ac);text-decoration:none;background:none;cursor:pointer}
+.btn:hover{background:var(--glow)}
+#boot{position:fixed;inset:0;z-index:99999;background:#000;color:var(--ac);padding:24px;transition:opacity .6s;cursor:pointer;font:400 14px/1.7 "JetBrains Mono",monospace}
+#boot.off{opacity:0;pointer-events:none}
+#boot small{color:var(--mut)}
+@media(max-width:700px){#lgt{display:none}.bar{gap:8px;padding:0 10px}.ics{position:fixed;left:0;right:0;top:auto;bottom:0;display:flex;overflow-x:auto;gap:6px;padding:8px;background:rgba(5,3,13,.94);border-top:1px solid var(--ac);z-index:9990}.ic{flex:none;width:76px}.hero{left:14px;right:14px;max-width:none;bottom:100px}.bd{max-height:calc(100vh - 240px)}.win{max-width:calc(100vw - 16px)}}
+@media(prefers-reduced-motion:reduce){.gl::before,.gl::after,.st i{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12L18.5 5.5"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h4l2-6 4 12 3-9 2 3h5"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></symbol>
+<symbol id="i-yara" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L22 22M8.5 8.5l-1.5 2 1.5 2M12.5 8.5l1.5 2-1.5 2"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/><path d="M12 11v5M9.5 13.5h5"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="i-tunnel" viewBox="0 0 24 24"><path d="M3 21V11a9 9 0 0118 0v10"/><path d="M8 21v-9a4 4 0 018 0v9"/></symbol>
+<symbol id="i-term" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 9l3 3-3 3M12 15h6"/></symbol>
+<symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+</defs></svg>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="boot" aria-hidden="true"><pre id="bl" style="margin:0;font:inherit"></pre><small>click to skip</small></div>
+
+<div class="bar">
+<b class="lg"><span id="lgt">MK//</span>OS</b>
+<div class="ctl" style="margin-left:auto"><span id="ck"></span></div>
+</div>
+
+<div id="desk">
+<div class="ics">
+<button class="ic" data-o="about"><svg><use href="#i-eye"/></svg>About</button>
+<button class="ic" data-o="tools"><svg><use href="#i-chip"/></svg>Toolbelt</button>
+<button class="ic" data-o="exp"><svg><use href="#i-folder"/></svg>Experience</button>
+<button class="ic" data-o="proj"><svg><use href="#i-cube"/></svg>Projects</button>
+<button class="ic" data-o="certs"><svg><use href="#i-shield"/></svg>Certs</button>
+<button class="ic" data-o="contact"><svg><use href="#i-mail"/></svg>Contact</button>
+</div>
+
+<div class="hero">
+<div class="st"><i></i>Open to SOC analyst and VAPT roles</div>
+<h1><span class="gl" data-t="Mohan Kumar VP">Mohan Kumar VP</span></h1>
+<p class="sb">Cybersecurity analyst: SOC, VAPT and digital forensics</p>
+<p class="hint">Open a window from the icons to explore my work.</p>
+</div>
+
+<section class="win" id="w-about" hidden><div class="tb"><span>about.txt</span><button class="x" aria-label="Close About">&times;</button></div><div class="bd">
+<p>I'm a cyber forensics graduate (B.Tech, Dr. M.G.R. Educational and Research Institute, 2022 to 2026) from Chennai.</p>
+<p>I trained with the Greater Chennai Police Cyber Crime Cell and I build detection labs with Wazuh, Zeek and Nmap. I practise both red team and blue team work.</p>
+<p>I'm looking for SOC analyst, VAPT and incident response roles.</p>
+</div></section>
+
+<section class="win" id="w-tools" hidden style="width:min(500px,calc(100vw - 24px))"><div class="tb"><span>toolbelt/</span><button class="x" aria-label="Close Toolbelt">&times;</button></div><div class="bd"><div class="tl">
+<div><svg><use href="#i-radar"/></svg>Nmap</div><div><svg><use href="#i-wave"/></svg>Wireshark</div><div><svg><use href="#i-bolt"/></svg>Burp Suite</div><div><svg><use href="#i-target"/></svg>Metasploit</div><div><svg><use href="#i-eye"/></svg>Zeek</div><div><svg><use href="#i-shield"/></svg>Wazuh</div><div><svg><use href="#i-yara"/></svg>YARA</div><div><svg><use href="#i-chip"/></svg>Binwalk</div><div><svg><use href="#i-folder"/></svg>Gobuster</div><div><svg><use href="#i-code"/></svg>Python</div><div><svg><use href="#i-tunnel"/></svg>dnscat2, iodine</div><div><svg><use href="#i-term"/></svg>Kali Linux</div><div><svg><use href="#i-cube"/></svg>VirtualBox</div>
+</div><p class="wh" style="margin:12px 0 0">Also: MITRE ATT&amp;CK, Ubuntu, Windows Server, incident response, GRC</p></div></section>
+
+<section class="win" id="w-exp" hidden style="width:min(580px,calc(100vw - 24px))"><div class="tb"><span>experience.log</span><button class="x" aria-label="Close Experience">&times;</button></div><div class="bd">
+<h3>Cybersecurity intern</h3><div class="org">Greater Chennai Police, Cyber Crime Cell and Central Crime Branch</div><div class="wh">Feb 2026 to Mar 2026</div>
+<ul><li>Assisted investigators in handling digital evidence and supporting cyber investigation workflows.</li><li>Worked across CCPS, CCB and Cyber Forensic Laboratory (CFL) operations.</li><li>Supported forensic examination while following evidence handling procedures.</li><li>Learned cybercrime investigation methods and legal requirements for digital evidence.</li></ul>
+<h3>Certified Penetration Tester training</h3><div class="org">RedTeam Hacker Academy, Chennai</div><div class="wh">Mar 2025 to Aug 2025</div>
+<ul><li>Ran vulnerability assessment and penetration tests in lab environments.</li><li>Practised reconnaissance, scanning and enumeration with Nmap, and tested web applications with Burp Suite.</li></ul>
+</div></section>
+
+<section class="win" id="w-proj" hidden style="width:min(580px,calc(100vw - 24px))"><div class="tb"><span>projects/</span><button class="x" aria-label="Close Projects">&times;</button></div><div class="bd">
+<div class="pr"><h3>FIRMXRAY</h3><div class="org">Real-time IoT security intelligence framework</div><ul><li>Discovers devices on the network with Nmap.</li><li>Analyses firmware with Binwalk and YARA.</li><li>Correlates findings with CVE and NVD data to identify vulnerabilities.</li></ul></div>
+<div class="pr"><h3>DNSC2</h3><div class="org">DNS tunneling detection and analysis</div><ul><li>Built an isolated lab with dnscat2 and iodine to simulate DNS-based command and control.</li><li>Detects tunneling with entropy analysis in Zeek and Python.</li><li>Validated against both tools and tested false positives with legitimate DNS queries.</li></ul><div class="wh">Zeek, Python, dnscat2, iodine, BIND9, Kali, Ubuntu, VirtualBox</div></div>
+</div></section>
+
+<section class="win" id="w-certs" hidden><div class="tb"><span>certs.md</span><button class="x" aria-label="Close Certs">&times;</button></div><div class="bd"><ul>
+<li>Certified Penetration Tester (CPT), ID RTXSTU1224014353</li><li>EC-Council Certified Ethical Hacker, in progress (expected Dec 2026 to Jan 2027)</li><li>Red Hat System Administration I (RH124)</li><li>Research paper presentation, NCICT'26-QUANT</li><li>B.Tech, Cyber Forensics and Information Security, 2022 to 2026</li></ul></div></section>
+
+<section class="win" id="w-contact" hidden><div class="tb"><span>contact.sh</span><button class="x" aria-label="Close Contact">&times;</button></div><div class="bd">
+<p>I'm looking for my first SOC analyst or VAPT role. If you're hiring, I'd love to hear from you.</p>
+<a class="btn" href="mailto:mohankumarvp2403@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/">LinkedIn</a><a class="btn" href="https://github.com/Mohxnn">GitHub</a>
+<p class="wh">+91 7305663830 | Chennai, India</p></div></section>
+</div>
+
+<script>
+(function(){
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
+var root=document.documentElement,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var z=10,n=0;
+function front(w){w.style.zIndex=++z}
+function open(id){var w=$('#w-'+id);if(!w)return;if(w.hidden){w.hidden=false;if(!w.dataset.p){var i=n++%6;w.style.left=Math.max(8,Math.min(innerWidth-w.offsetWidth-16,212+i*34))+'px';w.style.top=(66+i*30)+'px';w.dataset.p=1}}
+front(w)}
+$$('.ic').forEach(function(b){b.onclick=function(){open(b.dataset.o)}});
+$$('.win').forEach(function(w){
+$('.x',w).onclick=function(){w.hidden=true};
+w.addEventListener('pointerdown',function(){front(w)});
+var tb=$('.tb',w);
+tb.addEventListener('pointerdown',function(e){if(e.target.closest('.x'))return;
+var ox=e.clientX-w.offsetLeft,oy=e.clientY-w.offsetTop;tb.setPointerCapture(e.pointerId);
+function mv(e){w.style.left=Math.max(0,Math.min(innerWidth-120,e.clientX-ox))+'px';w.style.top=Math.max(52,Math.min(innerHeight-60,e.clientY-oy))+'px'}
+function up(){tb.removeEventListener('pointermove',mv);tb.removeEventListener('pointerup',up)}
+tb.addEventListener('pointermove',mv);tb.addEventListener('pointerup',up)})});
+function clock(){var d=new Date();$('#ck').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}clock();setInterval(clock,30000);
+var cv=$('#bg'),cx=cv.getContext('2d'),W,H,dr=[],pts=[],mx=0,my=0,c1,c2,ang=0,i;
+function col(){var s=getComputedStyle(root);c1=s.getPropertyValue('--ac').trim();c2=s.getPropertyValue('--ac2').trim()}col();
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;dr=[];for(var j=0;j<Math.ceil(W/18);j++)dr.push(Math.random()*H/18)}rs();addEventListener('resize',rs);
+for(i=0;i<70;i++)pts.push({x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random()*2-1});
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function fr(){cx.fillStyle='rgba(5,3,13,.16)';cx.fillRect(0,0,W,H);
+cx.font='14px JetBrains Mono, monospace';cx.fillStyle=c1;cx.globalAlpha=.25;
+for(var j=0;j<dr.length;j++){cx.fillText('0123456789ABCDEF'[Math.floor(Math.random()*16)],j*18,dr[j]*18);if(dr[j]*18>H&&Math.random()>.975)dr[j]=0;dr[j]+=.5}
+cx.globalAlpha=1;ang+=.003;var a=ang+mx*.9,ca=Math.cos(a),sa=Math.sin(a),R0=Math.min(W,H)*.62,P=pts.map(function(p){var x=p.x*ca-p.z*sa,zz=p.x*sa+p.z*ca,s=1.7/(2.4-zz);return[W*.62+x*s*R0*.9,H*.5+(p.y+my*.25)*s*R0*.55,s]});
+cx.lineWidth=1;cx.strokeStyle=c1;
+for(var u=0;u<P.length;u++)for(var v=u+1;v<P.length;v++){var dx=P[u][0]-P[v][0],dy=P[u][1]-P[v][1],d=dx*dx+dy*dy;if(d<9000){cx.globalAlpha=(1-d/9000)*.5;cx.beginPath();cx.moveTo(P[u][0],P[u][1]);cx.lineTo(P[v][0],P[v][1]);cx.stroke()}}
+cx.globalAlpha=1;cx.fillStyle=c2;
+P.forEach(function(q){cx.beginPath();cx.arc(q[0],q[1],1+q[2]*1.8,0,6.3);cx.fill()});
+if(!reduce)requestAnimationFrame(fr)}
+fr();
+var bt=$('#boot'),lines=['[ ok ] loading kernel modules','[ ok ] mounting /home/mohan','[ ok ] starting wazuh-agent','[ ok ] zeek: listening on eth0','[ ok ] loading portfolio','access granted. welcome.'],fin=0;
+function end(){if(fin)return;fin=1;bt.classList.add('off');setTimeout(function(){bt.remove()},700);open('about')}
+if(reduce){bt.remove();fin=1;open('about')}
+else{bt.onclick=end;var q=0;(function s(){if(fin)return;if(q<lines.length){$('#bl').textContent+=lines[q++]+'\n';setTimeout(s,240)}else setTimeout(end,500)})()}
+})();
+</script>
+</body>
+</html>
